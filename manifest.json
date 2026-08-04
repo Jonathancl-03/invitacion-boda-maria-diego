@@ -1,0 +1,10 @@
+{
+  "name": "Maria & Diego · Nuestra Boda",
+  "short_name": "M & D Boda",
+  "description": "Invitación digital de la boda de Maria & Diego",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF6F0",
+  "theme_color": "#8FA888",
+  "icons": []
+}
